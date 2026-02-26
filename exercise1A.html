@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Clock</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="exercise1.js" defer></script>
+</head>
+<body class="bg-gradient-to-br from-blue-100 to-indigo-200 min-h-screen flex items-center justify-center p-4">
+
+    <div class="w-full max-w-md">
+        
+        <!-- Clock Card -->
+        <div class="bg-white rounded-xl shadow-lg p-8 mb-6">
+            
+            <h1 class="text-3xl font-bold text-indigo-600 text-center mb-6">
+                Digital Clock
+            </h1>
+            
+            <div id="time" class="bg-indigo-50 rounded-lg p-6 mb-6 text-center">
+                <p class="text-5xl font-mono font-bold text-indigo-800">
+                    00:00:00
+                </p>
+            </div>
+            
+            <button onclick="stopClock()"
+                class="w-full bg-indigo-600 hover:bg-indigo-700 text-white 
+                       font-semibold py-3 px-4 rounded-lg 
+                       transition duration-200">
+                Stop the Clock
+            </button>
+        </div>
+        
+        <!-- Navigation Link -->
+        <div class="text-center">
+            <a href="./malicious.html" target="_blank" rel="noopener noreferrer"
+               class="inline-block text-indigo-700 hover:text-indigo-900 font-medium">
+                Go to Malicious Page
+            </a>
+        </div>
+        
+    </div>
+
+</body>
+</html>

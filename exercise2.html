@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cambodia Location Selector</title>
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.10/dist/full.min.css" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="exercise2.js" defer></script>
+</head>
+<body class="bg-base-200 min-h-screen flex items-center justify-center p-6">
+
+  <div class="card w-full max-w-lg bg-base-100 shadow-2xl rounded-2xl border border-gray-200">
+    <div class="card-body p-6">
+      <div class="flex items-center mb-6">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-primary mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3-.895 3-2-1.343-2-3-2z" />
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 12c-3.866 0-7 1.79-7 4v2h14v-2c0-2.21-3.134-4-7-4z" />
+        </svg>
+        <h2 class="card-title text-primary text-2xl font-bold">Select Your Location</h2>
+      </div>
+
+      <form action="https://jsonplaceholder.typicode.com/posts" method="post" class="space-y-5">
+        <!-- Province -->
+        <div class="form-control w-full">
+          <label class="label"><span class="label-text font-semibold">Province</span></label>
+          <select id="province" name="province" class="select select-bordered w-full hover:border-primary focus:border-primary focus:ring focus:ring-primary focus:ring-opacity-20">
+            <option value="" disabled selected>Select Province</option>
+          </select>
+        </div>
+
+        <!-- District -->
+        <div class="form-control w-full">
+          <label class="label"><span class="label-text font-semibold">District</span></label>
+          <select id="district" name="district" class="select select-bordered w-full hover:border-primary focus:border-primary focus:ring focus:ring-primary focus:ring-opacity-20" disabled>
+            <option value="" disabled selected>Select District</option>
+          </select>
+        </div>
+
+        <!-- Commune -->
+        <div class="form-control w-full">
+          <label class="label"><span class="label-text font-semibold">Commune</span></label>
+          <select id="commune" name="commune" class="select select-bordered w-full hover:border-primary focus:border-primary focus:ring focus:ring-primary focus:ring-opacity-20" disabled>
+            <option value="" disabled selected>Select Commune</option>
+          </select>
+        </div>
+
+        <!-- Village -->
+        <div class="form-control w-full">
+          <label class="label"><span class="label-text font-semibold">Village</span></label>
+          <select id="village" name="village" class="select select-bordered w-full hover:border-primary focus:border-primary focus:ring focus:ring-primary focus:ring-opacity-20" disabled>
+            <option value="" disabled selected>Select Village</option>
+          </select>
+        </div>
+
+        <!-- Buttons -->
+        <div class="flex justify-end gap-3 mt-4">
+          <button type="submit" class="btn btn-primary hover:btn-secondary transition-all duration-200">Submit</button>
+          <button type="button" onclick="window.location.reload()" class="btn btn-outline btn-error hover:btn-error-focus transition-all duration-200">Reset</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+</body>
+</html>
